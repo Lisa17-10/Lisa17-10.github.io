@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 'Tag Index'
+share-description: "Browse all Wingmates blog posts by topic: birds, butterflies, owls, migration, seasons, our backyard and more."
 ---
 
 {% assign date_format = site.date_format | default: "%B %-d, %Y" %}
@@ -25,7 +26,7 @@ title: 'Tag Index'
     <div class="post-list">
         {%- for post in site.tags[tag] -%}
             <div class="tag-entry">
-                <a href="{{ post.url | relative_url }}">{{- post.title -}}</a>
+                <a href="{{ post.url | relative_url }}">{% include post-title.html post=post %}</a>
                 <div class="entry-date">
                     <time datetime="{{- post.date | date_to_xmlschema -}}">{{- post.date | date: date_format -}}</time>
                 </div>

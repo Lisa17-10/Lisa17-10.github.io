@@ -1,0 +1,5 @@
+{%- comment -%} All photos of the month, newest first, from _data/photos.yml {%- endcomment -%}
+{%- assign potms = site.data.photos | where_exp: "p", "p.month" | sort: "month" | reverse -%}
+{%- for p in potms -%}
+{% include potm-entry.html photo=p style="page" %}
+{% endfor -%}

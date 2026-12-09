@@ -1,6 +1,7 @@
 ---
 layout: page
 title: About us
+share-description: "Meet Pratyay and Sreemala, the couple behind Wingmates: birders and nature photographers in Oklahoma, sharing birds, butterflies and wildlife through our lenses."
 ---
 
 ![](/assets/img/DP/owlshirt.jpg)

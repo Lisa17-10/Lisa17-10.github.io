@@ -1,0 +1,22 @@
+/* Wingmates additions to the Beautiful Jekyll theme. */
+
+/* --- Photo of the month (home page and Photo of the month page) --- */
+.potm { margin: 0 0 4.5rem; }
+.potm-img { display: block; margin: 0 auto; max-width: 100%; max-height: 85vh; width: auto; height: auto; }
+.potm-home .potm-img { max-width: min(100%, 850px); }
+.potm .photo-caption { font-size: 0.75em; margin-top: 0.4rem; }
+.potm .photo-caption p { margin: 0 0 0.6rem; }
+.potm-page .photo-caption { font-style: italic; }
+.potm-home .photo-caption { font-weight: bold; text-align: center; }
+.potm-month { margin-bottom: 0.6rem; }
+
+/* --- Keep the round logo clear of the menu on mid-size windows (1200-1439 px wide).
+       Below 1200 px the menu collapses into the button; from 1440 px it already fits. --- */
+@media (min-width: 1200px) and (max-width: 1439.98px) {
+  .navbar-custom .navbar-nav .nav-link,
+  .navbar-custom .navbar-nav .nav-item > a {
+    padding-left: 0.3rem !important;
+    padding-right: 0.3rem !important;
+    letter-spacing: 0.5px;
+  }
+}

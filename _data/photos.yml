@@ -1,0 +1,281 @@
+# Photos shown on the website, newest first.
+#
+# Photo of the month: copy one block, paste it at the TOP of this list and edit it.
+#   month:   year and month, in quotes, like "2026-03"
+#   image:   path of the photo inside the repo
+#   title:   the photo's title (shown in quotes on the site)
+#   by:      Pratyay or Sreemala
+#   caption: the text after the photographer's name. For several paragraphs,
+#            write "caption: |" and put each paragraph on its own indented
+#            line, with an empty line between paragraphs (see the oldest entries).
+# The home page shows the newest month automatically.
+
+- month: "2026-02"
+  image: /assets/img/POTM/2026/2.jpg
+  title: "Heartbroken..."
+  by: Pratyay
+  caption: "Cedar Waxwing on our pecan tree."
+
+- month: "2026-01"
+  image: /assets/img/Featured/20.jpg
+  title: "Singing in the rain"
+  by: Pratyay
+  caption: "Iiwi on Mamane, Maui, Hawaii."
+
+- month: "2025-12"
+  image: /assets/img/POTM/2025/12.jpg
+  title: "Looking the other way"
+  by: Pratyay
+  caption: "Sometimes we look the other way, especially when the battle is not ours to fight! The Northern Cardinal seemed to be undisturbed by the intense battle between these two Harris’ Sparrows over a bare patch on the ground on a snowy day."
+
+- month: "2025-11"
+  image: /assets/img/POTM/2025/11.jpg
+  title: "Opportunity"
+  by: Pratyay
+  caption: "A moth caterpillar covered in parasitoid wasp cocoons, but it was still alive. A flesh fly, seemingly attracted to the weakened insect, approaches to inspect it. The scene captures a brief moment of nature’s opportunistic interactions."
+
+- month: "2025-10"
+  image: /assets/img/POTM/2025/10.jpg
+  title: "Happy Fritillaries"
+  by: Pratyay
+  caption: "Two happy little Gulf Fritillaries visiting our Swamp milkweeds. The milkweed was not just a huge favorite of the monarchs, all kinds of pollinators love them."
+
+- month: "2025-09"
+  image: /assets/img/POTM/2025/09.jpg
+  title: "Swallowtail take off"
+  by: Pratyay
+  caption: "Pipevine Swallowtail on garden phlox."
+
+- month: "2025-08"
+  image: /assets/img/POTM/2025/08.jpg
+  title: "Symmetry"
+  by: Sreemala
+  caption: "I was glad to capture this Eastern Tiger Swallowtail flying in with almost perfect wing position..."
+
+- month: "2025-07"
+  image: /assets/img/POTM/2025/07.jpg
+  title: "Kickboxers on the milkweed"
+  by: Pratyay
+  caption: "This is from one of my most favorite series from this summer. This was also my first encounter with a Diana Fritillary. This male Diana was nectaring on the butterfly milkweed when the Monarch flew in. Mr Fritillary wasn't happy at all. There was some kickboxing that took place at this point and the Diana was finally able to win the battle as the Monarch went away."
+
+- month: "2025-06"
+  image: /assets/img/POTM/2025/6.jpg
+  title: "Little fingers"
+  by: Pratyay
+  caption: "It was hard to choose the best photo from June since we travelled and got many great photos. But this one from Stillwater ended up being my favorite one due to obvious personal reasons. I am glad that our two-year old likes finding butterflies, and in this case she pointed at this very tiny Phaon Crescent. I am sure she will learn over time that they can be observed without going so close, but for now I am just happy that she enjoys her time outdoors with all kinds of critters."
+
+- month: "2025-05"
+  image: /assets/img/POTM/2025/5.jpg
+  title: "Black and white notes"
+  by: Pratyay
+  caption: "Found this singing Black and White Warbler during our quick trip to Eastern Oklahoma."
+
+- month: "2025-04"
+  image: /assets/img/POTM/2025/4.jpg
+  title: "Yet another Scissortail fight"
+  by: Pratyay
+  caption: "We haven't photographed many scissortails lately, so took a trip out to the lakes and found these guys."
+
+- month: "2025-03"
+  image: /assets/img/POTM/2025/3.jpg
+  title: "The resilience of nature."
+  by: Pratyay
+  caption: "This area in Stillwater got heavily burnt during the devastating wildfire in March (see the black burnt pine branches). But this Pine Warbler was moving around and singing as usual when we visited the area a few days after the fire..."
+
+- month: "2025-02"
+  image: /assets/img/POTM/2025/2.jpg
+  title: "A drop of blood!"
+  by: Pratyay
+  caption: "A male Northern Cardinal from a snow day."
+
+- month: "2025-01"
+  image: /assets/img/POTM/2025/1.jpg
+  title: "The winter grays"
+  by: Pratyay
+  caption: "A Red-tailed Hawk soaring over the Oklahoma plains."
+
+- month: "2024-12"
+  image: /assets/img/POTM/2024/12.jpg
+  title: "Bee-eaters of Santiniketan"
+  by: Sreemala
+  caption: "Asian Green Bee-eater in territorial battle, photographed during our visit to Pratyay's hometown in India."
+
+- month: "2024-11"
+  image: /assets/img/POTM/2024/11.jpg
+  title: "The moon-eater of Stillwater!"
+  by: Pratyay
+  caption: "Something different here! While photographing the full moon at the lake, I found this oak tree in the foreground quite interesting and decided to compose the frame with the monster tree devouring the moon."
+
+- month: "2024-10"
+  image: /assets/img/POTM/2024/10.jpg
+  title: "The little one in action"
+  by: Pratyay
+  caption: "Willowleaf aster is one of the last flowers to bloom in our yard and the Dainty Sulphur is one of the last butterflies to visit. We had a wonderful time photographing them."
+
+- month: "2024-09"
+  image: /assets/img/POTM/2024/9.jpg
+  title: "The glowing wings"
+  by: Pratyay
+  caption: "When the light strikes the Gulf Fritillary's wings from the top, it glows! Enjoyed photographing this beauty sitting at a dark spot toplit a little bit by the midday sun!"
+
+- month: "2024-08"
+  image: /assets/img/POTM/2024/8.jpg
+  title: "Butterfly battles!"
+  by: Sreemala
+  caption: "A skipper approaching a golden crownbeard flower taken by a Bordered Patch."
+
+- month: "2024-07"
+  image: /assets/img/POTM/2024/7.jpg
+  title: "A Giant Surprise!"
+  by: Sreemala
+  caption: "We were delighted to find this Giant Swallowtail in our yard one summer morning. Look at the handsome fella coming in onto the Zinnia."
+
+- month: "2024-06"
+  image: /assets/img/POTM/2024/6.jpg
+  title: "Moth Monday!"
+  by: Pratyay
+  caption: "My old friend, White-lined Sphinx, nectaring on Common Vetch."
+
+- month: "2024-05"
+  image: /assets/img/POTM/2024/5.jpg
+  title: "A classic view"
+  by: Pratyay
+  caption: "Spring in Stillwater must include a scissortail image!"
+
+- month: "2024-04"
+  image: /assets/img/POTM/2024/4.jpg
+  title: "Festival of colors"
+  by: Pratyay
+  caption: "We photographed Painted Buntings up close after a very long time. These birds are unbelievably colorful!"
+
+- month: "2024-03"
+  image: /assets/img/POTM/2024/3.jpg
+  title: "Red-bellied Takeoff"
+  by: Pratyay
+  caption: "Had fun photographing our reliable Red-bellied Woodpeckers in the backyard."
+
+- month: "2024-02"
+  image: /assets/img/POTM/2024/2.jpg
+  title: "Red-shafted Flicker"
+  by: Pratyay
+  caption: "An uncommon visitor to the yard, a female Northern Flicker!"
+
+- month: "2024-01"
+  image: /assets/img/POTM/2024/1.jpg
+  title: "The beautiful Cedar Waxwing"
+  by: Pratyay
+  caption: "These birds may look like dull brownish birds from a distance. But look closer, and you will see all these beautiful colors."
+
+- month: "2023-12"
+  image: /assets/img/POTM/2023/12.jpg
+  title: "Short-eared Owl at dusk"
+  by: Pratyay
+  caption: "We went out looking for Short-eared Owls after a long time and we found some! We would have loved more of a natural perch, but this close encounter after the sunset was still worth it!"
+
+- month: "2023-11"
+  image: /assets/img/POTM/2023/11.jpg
+  title: "The dawn takeoff"
+  by: Pratyay
+  caption: "This unfolded as I came out of the tent at sunrise after camping by a nearby lake. The Franklin's Gulls (in the background, near the dam) usually take off after a good night's rest on the water as the first ray of sun hits them. So did the Great Blue Heron. The pink sky and water and the fog made the scene more beautiful."
+
+- month: "2023-10"
+  image: /assets/img/POTM/2023/10.jpg
+  title: "Little scissors!"
+  by: Pratyay
+  caption: "The females and immature scissortails don't have a tail as long as the male birds, but these shorter-tailed ones are more abundant during the fall before they migrate South (mostly due to all the new ones born this year). Here is one from this fall."
+
+- month: "2023-09"
+  image: /assets/img/POTM/2023/9.jpg
+  title: "A giant beauty!"
+  by: Pratyay
+  caption: "We recently photographed some beautiful Giant Swallowtails nectaring on these native thistles. These butterflies are bold and beautiful... and large! They happen to be the largest butterfly in North America."
+
+- month: "2023-08"
+  image: /assets/img/POTM/2023/8.jpg
+  title: "A sunset composition"
+  by: Pratyay
+  caption: "I was composing this nice sunset at our favorite lakeside, and I was hoping that a bird would fly in the scene. Speaking about composition, I loved how the flowers over the grasses looked against the purple sky and the scene asymmetrically framed by the tree and its leaves. The only thing missing was something flying in from the right. While it was definitely a possibility that a Purple Martin or a flycatcher would fly in, the execution is easier said than done because the bird may not be at the same distance where I wanted my focus to be. It took a bit of patience, but finally it did work out with this Common Grackle appearing in the scene."
+
+- month: "2023-07"
+  image: /assets/img/POTM/2023/7.jpg
+  title: "Light and shadows"
+  by: Sreemala
+  caption: "A scissor-tailed Flycatcher takes off after feeding on the grassy field. I always like when I can catch the bird in nice light against a darker backdrop. The sidelight on the front part of the bird was a bonus!"
+
+- month: "2023-06"
+  image: /assets/img/POTM/2023/6.jpg
+  title: "The usual \"Scissor-tailed\" pose"
+  by: Pratyay
+  caption: "A classic scissortail photo at sunset. The golden light always makes this beautiful bird look even more beautiful!"
+
+- month: "2023-05"
+  image: /assets/img/POTM/2023/5.jpg
+  title: "Sreeja's first bird on her life list!"
+  by: Pratyay
+  caption: "We went out to the lake for the first time after Sreeja's birth, and this beautiful Orchard Oriole welcomed us with its complicated song."
+
+- month: "2023-04"
+  image: /assets/img/POTM/2023/4.jpg
+  title: "The beautiful Sphinx"
+  by: Pratyay
+  caption: "Always so much fun to see the White-lined Sphinx moths hovering over the wildflowers in our yard! I was glad to get this image of the back of its wings in full display!"
+
+- month: "2023-03"
+  image: /assets/img/POTM/2023/3.jpg
+  title: "Henbit and the Sulphur"
+  by: Pratyay
+  caption: "Pollinators arrived soon to our yard full of common henbits including this first of the season Orange Sulphur butterfly."
+
+- month: "2023-02"
+  image: /assets/img/POTM/2023/2.jpg
+  title: "The elusive fox"
+  by: Sreemala
+  caption: "Or, not so elusive after all. This is an Island Fox that we recently photographed in the Channel Islands National Park, CA. A relative of the Grey Fox of the mainlands, these little guys evolved to become smaller (and cuter). Their numbers dwindled really badly at one point, but thanks to conservation efforts, they are now not very difficult to find on the island. This particular fox didn't care too much about the humans, and they even vocalized quite a bit during their photoshoot."
+
+- month: "2023-01"
+  image: /assets/img/POTM/2023/1.jpg
+  title: "Dance of the bee-eater"
+  by: Pratyay
+  caption: "We spent some time during our trip to India photographing Asian Green Bee-eaters. These elegant birds were quite fast for us to catch in action consistently, but we were able to get some aerial action thanks to improved autofocus of modern mirrorless cameras. We have shared some photos from the series on social media. This is one that we haven't shared, but really like as a contender for 'photo of the month'."
+
+- month: "2022-12"
+  image: /assets/img/POTM/2022/12.jpg
+  title: "Black-rumped Flameback"
+  by: Pratyay
+  caption: "Woodpeckers are Pratyay's favorite kind of birds, but somehow he tends to miss the good photo opportunities of these birds. So, he was glad to finally get a good look at this handsome woodpecker, a common bird in India."
+
+- month: "2022-11"
+  image: /assets/img/POTM/2022/11.jpg
+  title: "That tree"
+  by: Sreemala
+  caption: "Some of you who follow our photography may remember an image of this tree I took three years ago. It was a favorite of mine. This November, we went to this park again. It's typical of this spot to have some nice fog at dawn and the colorful leaves create a wonderful contrast. This time around it was a cloudy morning, and unfortunately, the leaves had already turned brown. So, it wasn't looking very photogenic. As were about to leave, the sun peaked through the cloud and suddenly the leaves that looked brown a few minutes ago turned vibrant orange lit by the golden light of the sun! We captured several photos, me with the longer lens and Pratyay with the wider one. I was quite happy with the outcome. The cormorant flying by was a nice bonus!"
+
+- month: "2022-10"
+  image: /assets/img/POTM/2022/10.jpg
+  title: "Gulf Fritillary"
+  by: Pratyay
+  caption: "My favorite butterfly from our area. The bright orange of the dorsal side of the wings is nice enough, but the beautiful colors and patterns under the wing are too good to ignore. Sreemala is the butterfly in flight expert, but she has been really busy with other things this fall. So, I tried to get some decent flight shots this time around. Hope you like this one."
+
+- month: "2022-09"
+  image: /assets/img/POTM/2022/09.jpg
+  title: "Ruby-throated Hummingbird"
+  by: Pratyay
+  caption: "September is the hummingbird month as the little ones come to the feeder very frequently to gather all the energy they need before they migrate. We call this bird \"One Ruby\" since this immature bird is just starting to get the ruby colored feathers on its throat. He is quite territorial and would attack and chase away all the adult males from the feeder area. Then it would come back to its favorite twig and do some stretching and preening. I was very happy to get this backlit photo of One Ruby stretching its tail feathers."
+
+- month: "2022-08"
+  image: /assets/img/POTM/2022/08.jpg
+  title: "Nine-banded Armadillo"
+  by: Pratyay
+  caption: |
+    This was one of those rare days when I was out taking photos alone since Sreemala has some work. She dropped me at the lake and was supposed to pick me up after sunset. It was a really good day. The sunset was amazing! After having a good time with scissortails and Purple Martins, I was finally planning to end the day with some sunset silhouettes when I noticed something unexpected in my frame. An armadillo right against the colorful sky!
+
+    I had photographed Nine-banded Armadillos several times at this park, but never close to the lake or with sunset clouds in the background. I was far away from the animal when I saw it. So, I silently moved towards it. These animals don't see well, and unless the wind is blowing the wrong way, it's not difficult to have them cooperate for photography. Once I was close enough, I got low and captured some images that I liked. I enjoyed this session while lying on the ground trying to be as low as possible while the armadillo kept doing its thing. I hope you like the outcome. The conditions needed that I process the image in this HDR-ish fashion which I typically don't do, but I think it gives the photo an even more prehistoric feel. Check out our social media pages for some other photos where I created a different silhouetted look.
+
+- month: "2022-07"
+  image: /assets/img/POTM/2022/07.jpg
+  title: "Scissor-tailed Flycatcher"
+  by: Pratyay
+  caption: |
+    When we moved to North-central Oklahoma four years ago, Sreemala and I, both birders and photographers, were not very hopeful about the bird photography opportunities in this part of the country. Given the fact that we had stayed in places with amazing photo ops in both the Eastern and Western part of the US, there were very little new things we could get, except, of course, the chance to photograph inarguably the best state bird of all states on its breeding ground. Over the last couple years we have got many photos of these Scissor-tailed Flycatchers that we liked. It gives me great joy to look back at their photos and videos (all are not even edited yet) and think about the enjoyable time we spent with them.
+
+    This year, one of our goals was to capture them in flight against backgrounds different from the boring blue sky and capture some more photos/videos showing their behaviors. It needs quite a bit of patience, but I think we are getting there. Hope you like this view in front of our local lake.

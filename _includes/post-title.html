@@ -1,0 +1,4 @@
+{%- comment -%} Post title plus subtitle, e.g. "Oklahoma Diaries: April 2022 - A birdy spring". Use: {% include post-title.html post=post %} {%- endcomment -%}
+{%- assign pt = include.post.title | strip -%}
+{%- assign ps = include.post.subtitle | strip -%}
+{%- if ps != "" -%}{{ pt }}: {{ ps }}{%- else -%}{{ pt }}{%- endif -%}

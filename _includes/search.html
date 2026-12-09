@@ -6,12 +6,12 @@
   <input type="text" id="nav-search-input" placeholder="Search">
   <ul id="search-results-container"></ul>
   
-  <script src="https://unpkg.com/simple-jekyll-search@latest/dest/simple-jekyll-search.min.js"></script>
+  <script src="https://unpkg.com/simple-jekyll-search@1.10.0/dest/simple-jekyll-search.min.js"></script>
   <script>
     var searchjson = '[ \
       {% for post in site.posts %} \
         { \
-          "title"    : "{% if post.title != "" %}{{ post.title | escape }}{% else %}{{ post.excerpt | strip_html | escape | strip }}{%endif%}", \
+          "title"    : "{% if post.title != "" %}{% capture st %}{% include post-title.html post=post %}{% endcapture %}{{ st | escape }}{% else %}{{ post.excerpt | strip_html | escape | strip }}{%endif%}", \
           "category" : "{{ post.tags | join: \', \' }}", \
           "url"      : "{{ site.baseurl }}{{ post.url }}", \
           "date"     : "{{ post.date | date: "%B %e, %Y" | default: "January 1, 1970" }}" \

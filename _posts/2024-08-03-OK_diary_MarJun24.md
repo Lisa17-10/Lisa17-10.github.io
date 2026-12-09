@@ -4,7 +4,7 @@ tags: [Oklahoma, Backyard, Spring, Statebird, Wildflowers, Butterflies]
 share-img: /assets/img/Blogs/12_OK_diary_MarJun24/sharethumb.jpg
 thumbnail-img: /assets/img/Blogs/12_OK_diary_MarJun24/thumb.jpg
 permalink: /2024/08/03/OK_diary_MarJun24
-subtitle: Warmer days
+subtitle: March-June 2024 - Warmer days
 excerpt: As spring officially settles in, one of the things we eagerly anticipate is the return of the scissortail flycatchers to our state. They arrive famished after a long migration, eager to satisfy their hunger with the abundance of bugs now buzzing around.
 cover-img: /assets/img/Blogs/12_OK_diary_MarJun24/cover.jpg
 category: Monthly_Updates

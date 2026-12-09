@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Friends of Wingmates
+share-description: "Enjoy our photos and stories? Become a Friend of Wingmates to let us know, or to get updates on new posts by email or social media."
 ---
 	
 <img src="/assets/img/pages/sealhi.jpg" width="80%" class="center"/>

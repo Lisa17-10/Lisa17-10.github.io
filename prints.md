@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Prints
+share-description: "Prints and photo books of our bird and nature photographs, available at cost to friends, with a suggested donation to nature conservation."
 ---
 
 

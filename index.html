@@ -2,22 +2,15 @@
 layout: home
 title: Wingmates
 subtitle: A photographic diary of our adventures
+share-description: "A photographic diary of our birding and wildlife adventures in Oklahoma and beyond, by Pratyay and Sreemala."
 cover-img: /assets/img/DP/bgcover.jpg
 ---
 
 {% if paginator.page == 1 %}
 
-<center> <span style="font-size: 2.5em">Photo of the month: February, 2026</span> </center>
-
-<br>
-
-<center>
-<div class="container">
-	
-<img src="/assets/img/POTM/2026/2.jpg" class="img-responsive"  width="850"/> <center> <b> <span style="font-size: 0.75em; text-align: left">'Heartbroken...'. Photographed by Pratyay. Cedar Waxwing on our pecan tree. </span> </b> </center>
-
-</div>
-</center>
+{%- assign potms = site.data.photos | where_exp: "p", "p.month" | sort: "month" | reverse -%}
+{%- assign latest_potm = potms | first -%}
+{% include potm-entry.html photo=latest_potm style="home" %}
 
 <br>
 <br>

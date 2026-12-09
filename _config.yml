@@ -6,7 +6,7 @@
 # --- Required options --- #
 
 # Name of website
-title: Home
+title: Wingmates
 
 # Your name to show in the footer
 author: All images are copyrighted &bull; Wingmates
@@ -106,6 +106,10 @@ post_search: true
 navbar-col:  "#526173"   #"#608cbe"   #"#4562a1"
 navbar-text-col: "#FFFFFF" #"#e6e6e6"
 navbar-border-col: "#999999"
+# Background of the page margins on tablets and computers (phones stay white).
+# Options: white, paper, mist, feathers, birds  (files in _includes/backgrounds/)
+background: paper
+
 page-col: "#FFFFFF"
 link-col: "#005fb3"
 hover-col: "#4c1a1a"
