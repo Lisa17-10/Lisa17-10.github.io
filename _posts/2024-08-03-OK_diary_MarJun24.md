@@ -51,7 +51,7 @@ Our backyard, usually bustling with familiar feathered friends, seemed even live
 *<span style="font-size: 0.75em;">Northern Cardinal at our fairy feeder early in the morning.</span>*
 
 <img src="/assets/img/Blogs/12_OK_diary_MarJun24/8a.jpg" class="center" width="100%"/>
-*<span style="font-size: 0.75em;">These male cardinals are indeed very birght!</span>*
+*<span style="font-size: 0.75em;">These male cardinals are indeed very bright!</span>*
 
 <img src="/assets/img/Blogs/12_OK_diary_MarJun24/9.jpg" class="center" width="750px"/>
 *<span style="font-size: 0.75em;">Clay-colored Sparrows visit during the spring migration. Love their subtle coloration.</span>*

@@ -33,7 +33,7 @@ Fall 2021 was strange! The fall colors came late, and the winter even later. The
 Usually the larger butterflies are very calm taking their turns to move around the flowers and drinking nectar. The little skippers, not so much! They would come to a flower and kick anyone else away from the flower and take its seat. As you might guess, these little feisty butterflies fly quickly, almost skipping from flower to flower instead of floating around. Even large butterflies like Monarchs are often mobbed by these little bullets! The skippers would happily chase away one another all the time, sometimes even flying straight towards us. Well, sometimes they get a dose of their own medicine! 
 
 <img src="/assets/img/Blogs/2_Fall2021_part2/2.jpg" width="100%"/>
-*<span style="font-size: 0.75em;">Gulf Fritiallry kicking a Skipper off to take the 'throne'</span>*
+*<span style="font-size: 0.75em;">Gulf Fritillary kicking a Skipper off to take the 'throne'</span>*
 
 <img src="/assets/img/Blogs/2_Fall2021_part2/3.jpg" width="100%"/>
 *<span style="font-size: 0.75em;">Skippers fighting for the flower</span>*
@@ -61,10 +61,10 @@ Fritillaries are beautiful butterflies! The Gulf and the Variegated Fritillaries
 *<span style="font-size: 0.75em;">The skipper got there first! But the Variegated Fritillary won't give up (the background of this image has been replaced)</span>*
 
 <img src="/assets/img/Blogs/2_Fall2021_part2/9.jpg" width="100%"/>
-*<span style="font-size: 0.75em;">Gulf frittilary choosing the freshest flower from the bunch</span>*
+*<span style="font-size: 0.75em;">Gulf Fritillary choosing the freshest flower from the bunch</span>*
 
 <img src="/assets/img/Blogs/2_Fall2021_part2/10.jpg" width="750px" class="center"/>
-*<span style="font-size: 0.75em;">Variegated Frittilary landing on the Cosmos</span>*
+*<span style="font-size: 0.75em;">Variegated Fritillary landing on the Cosmos</span>*
 
 
 If you want to take some nice butterfly photos, here are some tips for you. Unlike bird photography, mid-day is not such a bad time to take photos of butterflies. They are the most active when its warmer. So, if you want a sitting butterfly and would like more time to compose a shot, try early mornings, but if you are like us who enjoy action shots, definitely try warmer parts of the day. Besides them being more active, midday also gives an opportunity to get some interesting lighting as the sun shines from above. Since butterflies don’t have too many body parts that can cast shadows on itself, the sun being higher is not usually a problem. On the other hand, it can create some interesting backlight type effect as the light comes through the translucent wings without directly aiming at the sun. Give it a try the next time you are out taking butterfly photos. Here are two examples of such lighting. The underwings of the Gulf Fritillaries look especially gorgeous when light comes through.  
@@ -74,7 +74,7 @@ If you want to take some nice butterfly photos, here are some tips for you. Unli
 
 
 <img src="/assets/img/Blogs/2_Fall2021_part2/10a.jpg" width="750px" class="center"/>
-*<span style="font-size: 0.75em;">Gulf Frittilary looking for the the next stop</span>*
+*<span style="font-size: 0.75em;">Gulf Fritillary looking for the next stop</span>*
 
 Pipevine Swallowtails and Question Marks visited in smaller numbers. See below a relatively boring photo of the underwing of the Question Mark to see the reason behind its nomenclature. Do you see the white "?" ?
 
@@ -106,7 +106,7 @@ If you follow us on Facebook, you will know that we have a Red-shouldered Hawk i
 On Pratyay’s birthday, we were greeted by a handsome Yellow-billed Cuckoo on the pecan tree behind our house. Every fall, the Fall Webworms make their web on that tree, and it was a good opportunity for this bird to have a nice breakfast on the caterpillars! Cuckoos are typically expert caterpillar eaters, and they don’t mind the spiky ones. 
 
 <img src="/assets/img/Blogs/2_Fall2021_part2/14.jpg" width="100%"/>
-*<span style="font-size: 0.75em;">Our madatory fall migratory species</span>*
+*<span style="font-size: 0.75em;">Our mandatory fall migratory species</span>*
 
 
 
@@ -190,7 +190,7 @@ The Green Lynx Spider is also one of the hunters. They are widespread in the Uni
 While the Lynx and Crab Spiders were getting the reward of their patience by being able to catch some pollinators after waiting all day on the flowers, this Bold Jumping Spider seemed to be a bit too ambitious! I smiled when I saw it stalking this huge Monarch butterfly. These spiders often stalk their prey and then jump onto them, but this one soon realized that the Monarch is a little too big for it. Full credit for the “boldness” though!
 
 <img src="/assets/img/Blogs/2_Fall2021_part2/29a.jpg" width="100%"/>
-*<span style="font-size: 0.75em;">Too ambitious to catch a Monarh butterfly</span>*
+*<span style="font-size: 0.75em;">Too ambitious to catch a Monarch butterfly</span>*
 
 The skippers, as feisty they might be, are some of the smallest butterflies around, and often become easy prey to the predators. This Robber Fly, another ruthless predator, was all over it!
 
@@ -218,7 +218,7 @@ When birding and butterflying became slow, stumbling upon these strange looking 
 <br>
 <br>
 
-As the warmth of the fall months faded away, winter flocks of Europian Starlings started to gather. Every evening, they would gather at their roosting areas. Spots are first come first served! Late arrivers would never get the best spot on the wire! 
+As the warmth of the fall months faded away, winter flocks of European Starlings started to gather. Every evening, they would gather at their roosting areas. Spots are first come first served! Late arrivers would never get the best spot on the wire! 
 
 <img src="/assets/img/Blogs/2_Fall2021_part2/33.jpg" width="100%"/>
 *<span style="font-size: 0.75em;">Trying to fit in.</span>*

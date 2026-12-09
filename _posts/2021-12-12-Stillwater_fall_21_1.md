@@ -41,14 +41,14 @@ As the summer was changing to fall, we started seeing lots of skippers and other
 <img src="/assets/img/Blogs/1_Fall2021_part1/1.c.jpg" width="750px" class="center"/>
 
 
-*<span style="font-size: 0.75em;">From the top: Monarch, Question Mark, Common Buckeye, Gulf Frittilary</span>*
+*<span style="font-size: 0.75em;">From the top: Monarch, Question Mark, Common Buckeye, Gulf Fritillary</span>*
 
 Unlike birds, butterflies are most active during the warmest hours of the day which typically happens around 12-3 p.m. here. We have spent numerous hours getting caught by the butterflies and almost missed lunches, meetings and what not. At the end of the day, it was all worth it to witness them doing their thing, completely ignoring our presence. 
 
 <img src="/assets/img/Blogs/1_Fall2021_part1/2.jpg" width="750px" class="center"/>
 
 <img src="/assets/img/Blogs/1_Fall2021_part1/3.1.jpg" width="750px" class="center"/>
-*<span style="font-size: 0.75em;">Playful Gulf Frittilary</span>*
+*<span style="font-size: 0.75em;">Playful Gulf Fritillary</span>*
 
 
 Gorgeous Gulf Fritillaries were our favorites. The upper wings are bright orange, but the best part is their underwings with the most beautiful patterns! We were glad to see many of them at our backyard. Sreemala quickly got hooked into some “butterflies in flight” photography, and on one occasion, even went out alone to photograph some Painted Ladies. (Not good Sreemala!)
@@ -56,7 +56,7 @@ Gorgeous Gulf Fritillaries were our favorites. The upper wings are bright orange
 <img src="/assets/img/Blogs/1_Fall2021_part1/3.jpg" width="750px" class="center"/>
 
 <img src="/assets/img/Blogs/1_Fall2021_part1/butterflythumb.jpg" width="100%"/>
-*<span style="font-size: 0.75em;">Gulf Frittilary upper and under wings</span>*
+*<span style="font-size: 0.75em;">Gulf Fritillary upper and under wings</span>*
 
 
 

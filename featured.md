@@ -119,7 +119,7 @@ We don't submit to too many photography competitions, but we have been quite suc
 <br>
 
 <img src="/assets/img/Featured/15.jpg" width="100%"/>
-*<span style="font-size: 0.75em;">Coots flaoting on the lake at sunse.t Lake Carl Blackwell. Photographed by Pratyay. Oklahoma, 2022. </span>*
+*<span style="font-size: 0.75em;">Coots floating on the lake at sunset. Lake Carl Blackwell. Photographed by Pratyay. Oklahoma, 2022. </span>*
 <br>
 <br>
 <br>

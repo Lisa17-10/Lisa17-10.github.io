@@ -114,7 +114,7 @@ See our recent photos of the months below. Older photos will be archived as we m
 **Photo of March, 2025**
 
 <img src="/assets/img/POTM/2025/3.jpg" width="100%"/>
-*<span style="font-size: 0.75em;">'The resilience of nature.' photographed by Pratyay: This area in Stillwater got heavily burnt during the devastating wildfire in March (see the black black burnt pine branches). But this Pine Warbler was moving around and singing as usual when we visited the area a few days after the fire...</span>*
+*<span style="font-size: 0.75em;">'The resilience of nature.' photographed by Pratyay: This area in Stillwater got heavily burnt during the devastating wildfire in March (see the black burnt pine branches). But this Pine Warbler was moving around and singing as usual when we visited the area a few days after the fire...</span>*
 <br>
 <br>
 <br>
@@ -150,7 +150,7 @@ See our recent photos of the months below. Older photos will be archived as we m
 **Photo of November, 2024**
 
 <img src="/assets/img/POTM/2024/11.jpg" width="100%"/>
-*<span style="font-size: 0.75em;">'The moon-eater of Stillwater!' photographed by Pratyay: Something different here! While photographing the full moon at the lake, I found this oak tree in the foreground quite ineteresting and decided to compose the frame with the monster tree devouring the moon.</span>*
+*<span style="font-size: 0.75em;">'The moon-eater of Stillwater!' photographed by Pratyay: Something different here! While photographing the full moon at the lake, I found this oak tree in the foreground quite interesting and decided to compose the frame with the monster tree devouring the moon.</span>*
 <br>
 <br>
 <br>
@@ -168,7 +168,7 @@ See our recent photos of the months below. Older photos will be archived as we m
 **Photo of September, 2024**
 
 <img src="/assets/img/POTM/2024/9.jpg" width="100%"/>
-*<span style="font-size: 0.75em;">'The glowing wings' photographed by Pratyay: When the light strikes the Gulf Fritilary's wings from the top, it glows! Enjoyed photographing this beauty sitting at a dark spot toplit a little bit by the midday sun!</span>*
+*<span style="font-size: 0.75em;">'The glowing wings' photographed by Pratyay: When the light strikes the Gulf Fritillary's wings from the top, it glows! Enjoyed photographing this beauty sitting at a dark spot toplit a little bit by the midday sun!</span>*
 <br>
 <br>
 <br>
@@ -195,7 +195,7 @@ See our recent photos of the months below. Older photos will be archived as we m
 **Photo of June, 2024**
 
 <img src="/assets/img/POTM/2024/6.jpg" width="100%"/>
-*<span style="font-size: 0.75em;">'Moth Monday!' photographed by Pratyay: My old friend, White-winged Sphinx, nectaring on Common Vetch.</span>*
+*<span style="font-size: 0.75em;">'Moth Monday!' photographed by Pratyay: My old friend, White-lined Sphinx, nectaring on Common Vetch.</span>*
 <br>
 <br>
 <br>
@@ -253,7 +253,7 @@ See our recent photos of the months below. Older photos will be archived as we m
 **Photo of December, 2023**
 
 <img src="/assets/img/POTM/2023/12.jpg" width="100%"/>
-*<span style="font-size: 0.75em;">'Short-eared Owl at dusk' photographed by Pratyay: We went out looking for Short-eared Owls after a long time and we founds some!. We would have loved more of a natural perch, but this close encounter after the sunset was still worth it! </span>*
+*<span style="font-size: 0.75em;">'Short-eared Owl at dusk' photographed by Pratyay: We went out looking for Short-eared Owls after a long time and we found some! We would have loved more of a natural perch, but this close encounter after the sunset was still worth it! </span>*
 <br>
 <br>
 <br>
@@ -271,7 +271,7 @@ See our recent photos of the months below. Older photos will be archived as we m
 **Photo of October, 2023**
 
 <img src="/assets/img/POTM/2023/10.jpg" width="100%"/>
-*<span style="font-size: 0.75em;">'Little scissors!' photographed by Pratyay: The females and immature scissortails don't have a tail as long as the male birds, but these shorter-tailed ones are more abundant during the fall before the migrate South (mostly due to all the new ones born this year). Here is one from this fall.</span>*
+*<span style="font-size: 0.75em;">'Little scissors!' photographed by Pratyay: The females and immature scissortails don't have a tail as long as the male birds, but these shorter-tailed ones are more abundant during the fall before they migrate South (mostly due to all the new ones born this year). Here is one from this fall.</span>*
 <br>
 <br>
 <br>
@@ -325,7 +325,7 @@ See our recent photos of the months below. Older photos will be archived as we m
 **Photo of April, 2023**
 
 <img src="/assets/img/POTM/2023/4.jpg" width="100%"/>
-*<span style="font-size: 0.75em;">'The beautiful Sphinx' Always so much fun to see the White-lined Sphinx moths hovering over the wildflowers in our yard! I was glad to get this image of the back of its wings in full display! </span>*
+*<span style="font-size: 0.75em;">'The beautiful Sphinx' photographed by Pratyay: Always so much fun to see the White-lined Sphinx moths hovering over the wildflowers in our yard! I was glad to get this image of the back of its wings in full display! </span>*
 <br>
 <br>
 <br>
@@ -355,7 +355,7 @@ See our recent photos of the months below. Older photos will be archived as we m
 **Photo of January, 2023**
 
 <img src="/assets/img/POTM/2023/1.jpg" width="100%"/>
-*<span style="font-size: 0.75em;">'Dance of the bee-eater' photographed by Pratyay: We spent some time during our trip to India photographing Asian Green Bee-eaters. These elegant birds were quite fast for us to catch in action consistenty, but we were able to get some areal action thanks to improved autofocus of modern mirrorless cameras. We have shared some photos from the series on social media. This is one that we haven't shared, but really like as a contender for 'photo of the month'. </span>*
+*<span style="font-size: 0.75em;">'Dance of the bee-eater' photographed by Pratyay: We spent some time during our trip to India photographing Asian Green Bee-eaters. These elegant birds were quite fast for us to catch in action consistently, but we were able to get some aerial action thanks to improved autofocus of modern mirrorless cameras. We have shared some photos from the series on social media. This is one that we haven't shared, but really like as a contender for 'photo of the month'. </span>*
 <br>
 <br>
 <br>
@@ -405,7 +405,7 @@ We call this bird "One Ruby" since this immature bird is just starting to get th
 <img src="/assets/img/POTM/2022/08.jpg" width="100%"/>
 *<span style="font-size: 0.75em;">Nine-banded Armadillo photographed by Pratyay: This was one of those rare days when I was out taking photos alone since Sreemala has some work. She dropped me at the lake and was supposed to pick me up after sunset. It was a really good day. The sunset was amazing! After having a good time with scissortails and Purple Martins, I was finally planning to end the day with some sunset silhouettes when I noticed something unexpected in my frame. An armadillo right against the colorful sky! </span>*
 
-*<span style="font-size: 0.75em;">I had photographed Nine-banded Armadillos several times at this park, but never close to the lake or with sunset clouds in the background. I was far away frtom the animal when I saw it. So, I silently moved towards it. These animals don't see well, and unless the wind is blowing the wrong way, it's not difficult to have them cooperate for photography. Once I was close enough, I got low and captured some images that I liked. I enjoyed this session while lying on the ground trying to be as low as possible while the armadillo kept doing its thing. I hope you like the outcome. The conditions needed that I process the image in this HDR-ish fashion which I typically don't do, but I think it gives the photo an even more prehistoric feel. Check out our social media pages for some other photos where I created a different silhouetted look.
+*<span style="font-size: 0.75em;">I had photographed Nine-banded Armadillos several times at this park, but never close to the lake or with sunset clouds in the background. I was far away from the animal when I saw it. So, I silently moved towards it. These animals don't see well, and unless the wind is blowing the wrong way, it's not difficult to have them cooperate for photography. Once I was close enough, I got low and captured some images that I liked. I enjoyed this session while lying on the ground trying to be as low as possible while the armadillo kept doing its thing. I hope you like the outcome. The conditions needed that I process the image in this HDR-ish fashion which I typically don't do, but I think it gives the photo an even more prehistoric feel. Check out our social media pages for some other photos where I created a different silhouetted look.
 </span>*
 <br>
 <br>
