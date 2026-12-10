@@ -83,3 +83,53 @@
   .wm-best-item img { flex-basis: 96px; width: 96px; height: 96px; }
   .wm-best-excerpt { display: none; }
 }
+
+/* --- Gallery page (gallery.html) and its photo viewer (_includes/gallery-viewer.html) --- */
+.wm-gal-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0 1.2rem; }
+.wm-gal-filters[hidden] { display: none; }
+.wm-gal-filters button { border: 1px solid #cfd6de; background: #fff; color: #526173; border-radius: 999px;
+  padding: 0.3rem 0.9rem; font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+.wm-gal-filters button span { font-weight: 400; color: #8a96a3; margin-left: 0.15rem; }
+.wm-gal-filters button:hover { border-color: #526173; }
+.wm-gal-filters button.active { background: #526173; border-color: #526173; color: #fff; }
+.wm-gal-filters button.active span { color: #d6dde5; }
+.wm-gal { list-style: none; padding: 0; margin: 0 0 2rem; display: flex; flex-wrap: wrap; gap: 6px; }
+/* Rows that keep each photo's shape: width share and starting width both in proportion to --r
+   (the photo's width / height, from "ratio" in photos.yml); about 200-280 px tall rows. */
+.wm-gal li { flex: calc(var(--r) * 100) 1 calc(var(--r) * 200px); }
+.wm-gal::after { content: ""; flex: 999999 1 0; }   /* keeps the last, unfilled row at normal size */
+.wm-gal li[hidden] { display: none; }
+.wm-gal a { display: block; overflow: hidden; border-radius: 2px; background: #eee; }
+.wm-gal img { display: block; width: 100%; height: auto; aspect-ratio: var(--r); object-fit: cover; transition: transform 0.25s, opacity 0.25s; }
+.wm-gal a:hover img, .wm-gal a:focus img { transform: scale(1.04); opacity: 0.9; }
+@media (max-width: 575.98px) { .wm-gal { gap: 3px; } .wm-gal li { flex-basis: calc(var(--r) * 105px); } }
+
+.wm-lb-open { overflow: hidden; }
+.wm-lb { position: fixed; inset: 0; z-index: 2000; background: rgba(18, 18, 18, 0.97);
+  display: flex; align-items: center; justify-content: center; }
+.wm-lb[hidden] { display: none; }
+.wm-lb-fig { margin: 0; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; padding: 3.2rem 4.5rem 1rem; }
+.wm-lb-img { max-width: 100%; max-height: 72vh; object-fit: contain; box-shadow: 0 4px 30px rgba(0,0,0,.5); }
+.wm-lb-cap { color: #e8e8e8; max-width: 900px; width: 100%; margin-top: 1rem; font-size: 0.95rem; line-height: 1.5;
+  max-height: 20vh; overflow-y: auto; }
+.wm-lb-text p { margin: 0 0 0.5rem; }
+.wm-lb-text .wm-gal-note { color: #a8a8a8; font-size: 0.82rem; font-style: italic; }
+.wm-lb-cap a { color: #9fd3ff; }
+.wm-lb-links { display: flex; justify-content: space-between; margin: 0.3rem 0 0; font-size: 0.85rem; color: #a8a8a8; }
+.wm-lb-story { font-weight: 600; }
+.wm-lb button { position: absolute; background: none; border: 0; color: #fff; opacity: 0.8; cursor: pointer; line-height: 1;
+  font-family: Arial, sans-serif; }
+.wm-lb button:hover, .wm-lb button:focus { opacity: 1; }
+.wm-lb button:focus:not(:focus-visible) { outline: none; box-shadow: none; }
+.wm-lb-close { top: 0.6rem; right: 1rem; font-size: 2.6rem; }
+.wm-lb-prev, .wm-lb-next { top: 50%; transform: translateY(-50%); font-size: 4rem; padding: 1rem 0.8rem; }
+.wm-lb-prev { left: 0.4rem; }
+.wm-lb-next { right: 0.4rem; }
+@media (max-width: 767.98px) {
+  .wm-lb-fig { padding: 3rem 0.6rem 0.8rem; }
+  .wm-lb-img { max-height: 62vh; }
+  .wm-lb-cap { max-height: 26vh; font-size: 0.88rem; }
+  .wm-lb-prev, .wm-lb-next { top: auto; bottom: 0.2rem; transform: none; font-size: 2.6rem; padding: 0.4rem 0.8rem; }
+}

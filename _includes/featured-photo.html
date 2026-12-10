@@ -1,0 +1,14 @@
+{%- comment -%} One photo on the Featured page, from _data/photos.yml. {%- endcomment -%}
+{%- assign p = include.photo -%}
+{%- if p.featured_caption -%}{%- assign fcap = p.featured_caption -%}
+{%- else -%}{%- capture fcap -%}'{{ p.title }}'. Photographed by {{ p.by }}. {{ p.caption }}{%- endcapture -%}{%- endif -%}
+{%- if p.featured_size == "medium" %}
+<img src="{{ p.image | relative_url }}" width="750px" class="center" alt="{{ p.title | escape }}"/>
+{%- else %}
+<img src="{{ p.image | relative_url }}" width="100%" alt="{{ p.title | escape }}"/>
+{%- endif %}
+<span class="wm-caption">{{ fcap }}</span>
+<br>
+<br>
+<br>
+<br>

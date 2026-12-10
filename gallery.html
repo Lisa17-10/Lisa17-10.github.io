@@ -1,0 +1,53 @@
+---
+layout: page
+title: Gallery
+permalink: /gallery/
+share-description: "A gallery of our favorite photos: birds, butterflies, wildlife and landscapes from Oklahoma and our travels."
+---
+
+<p>Our favorite photos in one place: every photo of the month and our award-winning and featured photos. Click a photo to see it larger.</p>
+
+{% comment %}
+  This page builds itself from _data/photos.yml: every entry with "gallery: yes", in the
+  order of that file. Small copies of the photos (440 px tall, uncropped) are in
+  /assets/img/thumbs/. Each photo keeps its own shape: every row is filled edge to edge by
+  giving each photo a share of the width in proportion to its "ratio" (width / height), so
+  the photos in one row get the same height and nothing is cropped.
+  The viewer that opens when a photo is clicked is in _includes/gallery-viewer.html.
+{% endcomment %}
+{%- assign wm_gal = site.data.photos | where: "gallery", true -%}
+{%- assign wm_static = site.static_files | map: "path" -%}
+{%- assign wm_cats = "birds,butterflies,insects,mammals,landscapes" | split: "," -%}
+
+<div class="wm-gal-filters" role="group" aria-label="Show photos of" hidden>
+  <button type="button" class="active" data-cat="all" aria-pressed="true">All <span>{{ wm_gal.size }}</span></button>
+  {%- for c in wm_cats -%}
+    {%- assign n = wm_gal | where: "category", c | size -%}
+    {%- if n > 0 %}
+  <button type="button" data-cat="{{ c }}" aria-pressed="false">{% if c == "butterflies" %}Butterflies &amp; moths{% else %}{{ c | capitalize }}{% endif %} <span>{{ n }}</span></button>
+    {%- endif -%}
+  {%- endfor %}
+</div>
+
+<ul class="wm-gal">
+{%- for p in wm_gal -%}
+  {%- assign thumb = p.image | replace_first: "/assets/img/", "/assets/img/thumbs/" -%}
+  {%- unless wm_static contains thumb -%}{%- assign thumb = p.image -%}{%- endunless -%}
+  {%- if p.month -%}
+    {%- capture gcap -%}'{{ p.title }}' photographed by {{ p.by }}: {{ p.caption }}{%- endcapture -%}
+    {%- assign gnote = p.month | append: "-01" | date: "%B %Y" | prepend: "Photo of the month, " -%}
+  {%- else -%}
+    {%- assign gcap = p.featured_caption | default: p.caption -%}
+    {%- assign gnote = "Featured photo" -%}
+  {%- endif %}
+  {%- assign r = p.ratio | default: 1.5 %}
+  <li data-cat="{{ p.category | default: 'other' }}" style="--r:{{ r }}">
+    <a href="{{ p.image | relative_url }}"{% if p.story %} data-story="{{ p.story | relative_url }}"{% endif %}>
+      <img src="{{ thumb | relative_url }}" alt="{{ p.title | escape }}" loading="lazy" width="{{ r | times: 440 | round }}" height="440">
+    </a>
+    <div class="wm-gal-cap" hidden>{{ gcap | markdownify }}<p class="wm-gal-note">{{ gnote }}</p></div>
+  </li>
+{%- endfor %}
+</ul>
+
+{% include gallery-viewer.html %}

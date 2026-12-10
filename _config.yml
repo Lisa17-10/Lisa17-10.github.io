@@ -21,6 +21,7 @@ navbar-links:
     - Full Index: "fullindex"
   Favorites:
     - Best of Wingmates: "bestof"
+    - Gallery: "gallery"
     - Photo of the month: "potm"
     - Featured: "featured"
   Prints: "prints"
