@@ -41,6 +41,7 @@ layout: base
 
       <article role="main" class="blog-post">
         {{ content }}
+        {% include post-closing.html %}
       </article>
 
       {% if page.tags.size > 0 %}
@@ -63,6 +64,9 @@ layout: base
       {% if page.social-share %}
         {% include social-share.html %}
       {% endif %}
+
+      {% include series-row.html %}
+      {% include related-posts.html %}
 
       <ul class="pagination blog-pager">
         {% if page.previous.url %}

@@ -1,5 +1,6 @@
 ---
 title: Diana and the Monarch
+best-of: true
 tags: [Oklahoma, Butterflies, Short]
 share-img: /assets/img/Shorts/1_MonarchFrit/thumb.jpg
 thumbnail-img: /assets/img/Shorts/1_MonarchFrit/thumb.jpg

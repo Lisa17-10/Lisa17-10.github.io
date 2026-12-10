@@ -21,6 +21,13 @@
   }
 }
 
+/* --- Menu drop-downs (Index, Favorites) on wide screens: as wide as their longest item,
+       so names like "Best of Wingmates" don't break mid-word; lined up with the right edge. --- */
+@media (min-width: 1200px) {
+  .navbar-custom .nav-item.dropdown .dropdown-menu { width: auto; min-width: 100%; word-break: normal; left: auto; right: 0; }
+  .navbar-custom .nav-item.dropdown .dropdown-menu .dropdown-item { white-space: nowrap; padding-left: 0.9rem; padding-right: 0.9rem; }
+}
+
 /* --- Photo captions in posts and on Featured: <span class="wm-caption">...</span>
        (not "caption": the theme already styles that name differently) --- */
 .wm-caption { font-size: 0.75em; font-style: italic; }
@@ -31,5 +38,48 @@
 /* --- Short "about us" line at the top of the footer (not shown on the About page) --- */
 .footer-about { display: flex; align-items: center; justify-content: center; gap: 0.9rem;
                 max-width: 36rem; margin: 0 auto 1.5rem; text-align: left; }
+.footer-about > a { flex: none; line-height: 0; }
 .footer-about img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex: none; }
 .footer-about p { margin: 0; font-size: 0.95rem; line-height: 1.45; color: #555; }
+
+/* --- End of each post: closing line, series row, related posts --- */
+.wm-closing { margin: 2.5rem 0 0.5rem; padding: 1rem 1.2rem; border-top: 1px solid #e3ddd0; border-bottom: 1px solid #e3ddd0;
+  text-align: center; font-style: italic; color: #555; font-size: 1.02rem; }
+.wm-endhead { font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 0.8rem;
+  letter-spacing: 0.12em; text-transform: uppercase; color: #526173; margin: 0 0 0.9rem; }
+.wm-series, .wm-related { margin: 2.5rem 0 1.5rem; }
+.wm-series-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 1rem 0.8rem; }
+.wm-series-row a { display: block; text-align: center; text-decoration: none; color: #666;
+  font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 600; font-size: 0.72rem; line-height: 1.25; }
+.wm-series-row img { display: block; width: 100%; max-width: 96px; height: auto; aspect-ratio: 1; object-fit: cover;
+  border-radius: 50%; margin: 0 auto 0.4rem; transition: transform 0.15s; }
+.wm-series-row a:hover img { transform: scale(1.06); }
+.wm-rp { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.wm-rp-card { display: block; text-decoration: none; color: #333; }
+.wm-rp-card:hover { text-decoration: none; }
+.wm-rp-card img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px; margin-bottom: 0.5rem; }
+.wm-rp-card b { display: block; font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 0.95rem; }
+.wm-rp-card span { display: block; font-size: 0.85rem; color: #777; font-style: italic; }
+.wm-rp-card:hover b { color: #0085a1; }
+@media (max-width: 575.98px) {
+  .wm-rp { grid-template-columns: 1fr; gap: 0.9rem; }
+  .wm-rp-card { display: grid; grid-template-columns: 120px 1fr; column-gap: 0.9rem; align-items: center; }
+  .wm-rp-card img { grid-row: 1 / span 2; margin-bottom: 0; }
+  .wm-rp-card b { align-self: end; }
+  .wm-rp-card span { align-self: start; }
+  .wm-series-row { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* --- Best of Wingmates page --- */
+.wm-best { margin-top: 2rem; }
+.wm-best-item { display: flex; gap: 1.4rem; align-items: flex-start; padding: 1.2rem 0; border-top: 1px solid #eee;
+  text-decoration: none; color: #404040; }
+.wm-best-item:hover { text-decoration: none; }
+.wm-best-item:hover b { color: #0085a1; }
+.wm-best-item img { flex: 0 0 180px; width: 180px; height: 180px; object-fit: cover; border-radius: 3px; }
+.wm-best-text b { display: block; font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 1.15rem; margin-bottom: 0.5rem; }
+.wm-best-excerpt { display: block; font-size: 0.98rem; }
+@media (max-width: 575.98px) {
+  .wm-best-item img { flex-basis: 96px; width: 96px; height: 96px; }
+  .wm-best-excerpt { display: none; }
+}

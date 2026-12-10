@@ -1,5 +1,6 @@
 ---
 title: Oklahoma Diaries
+series: Oklahoma Diaries
 tags: [Oklahoma, Backyard, Spring, Wildflowers]
 share-img: /assets/img/Blogs/11_OK_diary_FebMar24/sharethumb.jpg
 thumbnail-img: /assets/img/Blogs/11_OK_diary_FebMar24/thumb.jpg

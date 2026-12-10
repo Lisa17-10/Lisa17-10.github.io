@@ -1,0 +1,110 @@
+{%- comment -%}
+  "You might also enjoy": three cards at the end of each post.
+  Cards 1 and 2: the posts sharing the most tags with this one. The tag "Oklahoma" is
+  ignored (every post has it), and posts from this post's own series are skipped (the
+  series row already shows them). Ties are broken at random on each visit.
+  Card 3: a random pick from the Best of Wingmates page (posts with "best-of: true"),
+  not this post and not one of the first two cards.
+  The page is built with fixed picks first; the small script below then makes the
+  random choices in the reader's browser. Without the script the fixed picks stay.
+{%- endcomment -%}
+{%- assign rp_keys = "" | split: "" -%}
+{%- for post in site.posts -%}
+  {%- if post.url == page.url -%}{%- continue -%}{%- endif -%}
+  {%- if page.series and post.series == page.series -%}{%- continue -%}{%- endif -%}
+  {%- assign rp_score = 0 -%}
+  {%- for t in post.tags -%}
+    {%- if t != "Oklahoma" and page.tags contains t -%}{%- assign rp_score = rp_score | plus: 1 -%}{%- endif -%}
+  {%- endfor -%}
+  {%- assign rp_new = 999 | minus: forloop.index0 -%}
+  {%- capture rp_key -%}{{ rp_score | prepend: "00" | slice: -2, 2 }}|{{ rp_new }}|{{ forloop.index0 }}{%- endcapture -%}
+  {%- assign rp_keys = rp_keys | push: rp_key -%}
+{%- endfor -%}
+{%- assign rp_keys = rp_keys | sort | reverse -%}
+
+{%- comment -%} Fixed picks for the first build: top two by shared tags, newest first on ties. {%- endcomment -%}
+{%- assign rp_picks = "" | split: "" -%}
+{%- for k in rp_keys limit: 2 -%}
+  {%- assign rp_i = k | split: "|" | last | plus: 0 -%}
+  {%- assign rp_picks = rp_picks | push: site.posts[rp_i] -%}
+{%- endfor -%}
+{%- assign rp_best_all = site.posts | where: "best-of", true -%}
+{%- assign rp_best = "" | split: "" -%}
+{%- assign rp_best_any = "" | split: "" -%}
+{%- for post in rp_best_all -%}
+  {%- if post.url == page.url -%}{%- continue -%}{%- endif -%}
+  {%- assign rp_dup = false -%}
+  {%- for p in rp_picks -%}{%- if p.url == post.url -%}{%- assign rp_dup = true -%}{%- endif -%}{%- endfor -%}
+  {%- if rp_dup -%}{%- continue -%}{%- endif -%}
+  {%- assign rp_best_any = rp_best_any | push: post -%}
+  {%- if page.series and post.series == page.series -%}{%- continue -%}{%- endif -%}
+  {%- assign rp_best = rp_best | push: post -%}
+{%- endfor -%}
+{%- if rp_best.size == 0 -%}{%- assign rp_best = rp_best_any -%}{%- endif -%}
+{%- if rp_best.size > 0 -%}
+  {%- assign rp_j = page.date | date: "%j" | plus: 0 | modulo: rp_best.size -%}
+  {%- assign rp_picks = rp_picks | push: rp_best[rp_j] -%}
+{%- endif -%}
+
+{%- if rp_picks.size > 0 -%}
+<section class="wm-related" aria-label="You might also enjoy">
+  <h5 class="wm-endhead">You might also enjoy</h5>
+  <div class="wm-rp" id="wm-rp">
+    {%- for post in rp_picks -%}
+      {%- assign thumb = post.thumbnail-img | default: post.share-img | default: post.cover-img -%}
+      <a class="wm-rp-card" href="{{ post.url | relative_url }}">
+        <img src="{{ thumb | relative_url }}" alt="" loading="lazy" width="400" height="300">
+        <b>{{ post.title }}</b>
+        {%- if post.subtitle and post.subtitle != "" %}<span>{{ post.subtitle }}</span>{% endif -%}
+      </a>
+    {%- endfor -%}
+  </div>
+</section>
+
+{%- comment -%} Data for the random picks: every candidate with its shared-tag count, and the Best of list. {%- endcomment -%}
+{%- capture rp_json -%}
+{"tags":[
+{%- for k in rp_keys -%}
+  {%- assign rp_parts = k | split: "|" -%}
+  {%- assign rp_i = rp_parts[2] | plus: 0 -%}
+  {%- assign post = site.posts[rp_i] -%}
+  {%- assign thumb = post.thumbnail-img | default: post.share-img | default: post.cover-img -%}
+  {"u":{{ post.url | relative_url | jsonify }},"t":{{ post.title | jsonify }},"s":{{ post.subtitle | default: "" | jsonify }},"i":{{ thumb | relative_url | jsonify }},"n":{{ rp_parts[0] | plus: 0 }}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+],"best":[
+{%- for post in rp_best_any -%}
+  {%- assign thumb = post.thumbnail-img | default: post.share-img | default: post.cover-img -%}
+  {%- assign rp_same = false -%}{%- if page.series and post.series == page.series -%}{%- assign rp_same = true -%}{%- endif -%}
+  {"u":{{ post.url | relative_url | jsonify }},"t":{{ post.title | jsonify }},"s":{{ post.subtitle | default: "" | jsonify }},"i":{{ thumb | relative_url | jsonify }},"same":{{ rp_same }}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]}
+{%- endcapture -%}
+<script>
+(function () {
+  try {
+    var d = {{ rp_json | strip_newlines }};
+    var box = document.getElementById("wm-rp");
+    if (!box || d.tags.length === 0) return;
+    // Most shared tags first; random order among posts with the same count.
+    var ranked = d.tags.map(function (p) { return { p: p, r: Math.random() }; })
+      .sort(function (a, b) { return (b.p.n - a.p.n) || (a.r - b.r); })
+      .map(function (x) { return x.p; });
+    var picks = ranked.slice(0, 2);
+    var taken = picks.map(function (p) { return p.u; });
+    var free = d.best.filter(function (p) { return taken.indexOf(p.u) < 0; });
+    var other = free.filter(function (p) { return !p.same; });
+    var pool = other.length ? other : free;
+    if (pool.length) picks.push(pool[Math.floor(Math.random() * pool.length)]);
+    box.innerHTML = "";
+    picks.forEach(function (p) {
+      var a = document.createElement("a"); a.className = "wm-rp-card"; a.href = p.u;
+      var img = document.createElement("img"); img.src = p.i; img.alt = ""; img.loading = "lazy"; img.width = 400; img.height = 300;
+      var b = document.createElement("b"); b.textContent = p.t;
+      a.appendChild(img); a.appendChild(b);
+      if (p.s) { var s = document.createElement("span"); s.textContent = p.s; a.appendChild(s); }
+      box.appendChild(a);
+    });
+  } catch (e) { /* keep the fixed picks */ }
+})();
+</script>
+{%- endif -%}

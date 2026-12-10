@@ -18,6 +18,16 @@
     </a>
   {% endif %}
 
+  {% if site.share-links-active.pinterest %}
+    {%- assign pin_img = page.share-img | default: page.thumbnail-img | default: page.cover-img | default: site.avatar -%}
+    {%- capture pin_text -%}{% include post-title.html post=page %} | {{ site.title }}{%- endcapture -%}
+    <a href="https://www.pinterest.com/pin/create/button/?url={{ page.url | absolute_url | url_encode }}&media={{ pin_img | absolute_url | url_encode }}&description={{ pin_text | url_encode }}"
+      class="btn btn-social-icon btn-pinterest" title="Save to Pinterest" target="_blank" rel="noopener">
+      <span class="fab fa-fw fa-pinterest-p" aria-hidden="true"></span>
+      <span class="sr-only">Pinterest</span>
+    </a>
+  {% endif %}
+
   {% if site.share-links-active.facebook %}
     <a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url | url_encode }}"
       class="btn btn-social-icon btn-facebook" title="Share on Facebook">

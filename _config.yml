@@ -20,6 +20,7 @@ navbar-links:
     - Tag Index: "/tags"
     - Full Index: "fullindex"
   Favorites:
+    - Best of Wingmates: "bestof"
     - Photo of the month: "potm"
     - Featured: "featured"
   Prints: "prints"
@@ -67,15 +68,17 @@ social-network-links:
 #  ORCID: your ORCID ID
 #  google-scholar: your google scholar
 
-# If you want to show a link to an RSS in the footer, add the site description here.
-# If you don't want to show an RSS link, remove the following line.
+# Description of the RSS feed (feed.xml). Keep this line: feed readers use it.
 rss-description: Blog site of the Wingmates
+# Show the RSS icon in the footer? (Wingmates: no. The feed itself keeps working.)
+rss-footer-icon: false
 
 # --- General options --- #
 
 # Select which social network share links to show in posts
 share-links-active:
-  twitter: true
+  twitter: false
+  pinterest: true
   facebook: true
   linkedin: false
   vk: false
