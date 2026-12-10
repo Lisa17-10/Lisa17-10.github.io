@@ -111,7 +111,7 @@ navbar-text-col: "#FFFFFF" #"#e6e6e6"
 navbar-border-col: "#999999"
 # Background of the page margins on tablets and computers (phones stay white).
 # Options: white, paper, mist, feathers, birds  (files in _includes/backgrounds/)
-background: mist
+background: white
 
 page-col: "#FFFFFF"
 link-col: "#005fb3"
