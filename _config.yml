@@ -112,9 +112,11 @@ navbar-border-col: "#999999"
 # Background of the page margins on tablets and computers (phones stay white).
 # Options: white, paper, mist, feathers, birds  (files in _includes/backgrounds/)
 background: paper
-# Wider photos on wide screens (1200 px and up): true or false. Text width never changes.
-# Works with every background above.
+# Wide mode for wide screens (1200 px and up): true or false. Works with every background above.
+# When true, photos grow to up to 1100 px and the text column to wide-text-width
+# (in px, between 920 and 1100; 920 is the normal width). Phones and tablets are not affected.
 wide-photos: true
+wide-text-width: 1000
 
 page-col: "#FFFFFF"
 link-col: "#005fb3"
