@@ -6,6 +6,13 @@
 
 @media (min-width: 768px) {
   body { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.2 0 0 0 0 0.25 0 0 0 0 0.32 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"), #edf0f3 !important; }
-  .main-col { background: #fff; padding: 2.25rem 3rem 1.5rem; border-radius: 3px;
-              box-shadow: 0 1px 14px rgba(60, 50, 30, .08); }
+  /* White reading panel. It is a little wider than the theme's column, by exactly its
+     extra side padding, so the text itself stays as wide as before the backgrounds existed. */
+  .main-col { background: #fff; padding: 2.25rem 1.5rem 1.5rem; border-radius: 3px;
+              box-shadow: 0 1px 14px rgba(60, 50, 30, .08);
+              flex: 0 0 auto; width: calc(100% + 18px); max-width: none; margin-left: -9px; margin-right: -9px; }
+}
+@media (min-width: 992px) {
+  .main-col { padding-left: 3rem; padding-right: 3rem;
+              width: calc(83.333333% + 6rem - 30px); margin-left: calc(8.333333% - 3rem + 15px); margin-right: 0; }
 }
