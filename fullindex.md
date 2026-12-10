@@ -10,6 +10,8 @@ share-description: "Every Wingmates blog post in one place, newest first, from t
 
 **[About Us](https://www.wing-mates.com/aboutme/)**
 
+**[What are the Wingmates up to?](https://www.wing-mates.com/updates/)**
+
 **[Want to be Friends of Wingmates?](https://www.wing-mates.com/friends/)**
 
 **[Featured Photos](https://www.wing-mates.com/featured/)**

@@ -128,9 +128,9 @@ The Birdlam shirts were lovely! So, like every year, a Birdlam shirt selfie was 
 	
 </div>
 </div>
-		
 
-	
-	
-	
-	
+<br>
+
+## Contact us
+
+Have a question, want a print, or just want to say hello? Email us at <a href="mailto:wingmates2021@gmail.com">wingmates2021@gmail.com</a>, or send us a message on <a href="https://www.facebook.com/thewingmates">Facebook</a> or <a href="https://www.instagram.com/thewingmates/">Instagram</a>.

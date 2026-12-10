@@ -20,3 +20,16 @@
     letter-spacing: 0.5px;
   }
 }
+
+/* --- Photo captions in posts and on Featured: <span class="wm-caption">...</span>
+       (not "caption": the theme already styles that name differently) --- */
+.wm-caption { font-size: 0.75em; font-style: italic; }
+
+/* --- Link to the updates page, below the photo of the month on the home page --- */
+.updates-link { text-align: center; font-size: 1.15rem; font-style: italic; margin: 0.5rem 0 2.5rem; }
+
+/* --- Short "about us" line at the top of the footer (not shown on the About page) --- */
+.footer-about { display: flex; align-items: center; justify-content: center; gap: 0.9rem;
+                max-width: 36rem; margin: 0 auto 1.5rem; text-align: left; }
+.footer-about img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex: none; }
+.footer-about p { margin: 0; font-size: 0.95rem; line-height: 1.45; color: #555; }

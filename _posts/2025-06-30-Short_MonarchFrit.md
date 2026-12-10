@@ -21,7 +21,7 @@ Just to be clear, this short post has nothing to do with the British Royal Famil
 This male Diana was nectaring on the butterfly milkweed when the Monarch flew in.
 
 <img src="/assets/img/Shorts/1_MonarchFrit/1.jpg" class="center" width="750px"/>
-*<span style="font-size: 0.75em;">Monarch trying to take over the butterfly milkweed already occupied by the fritillary. </span>*
+<span class="wm-caption">Monarch trying to take over the butterfly milkweed already occupied by the fritillary. </span>
 
 Mr Fritillary wasn't happy at all. There was some kickboxing that took place at this point and there was a clear winner... Any guess who it was?
 
@@ -32,7 +32,7 @@ Mr Fritillary wasn't happy at all. There was some kickboxing that took place at 
 <img src="/assets/img/Shorts/1_MonarchFrit/4.jpg" class="center" width="750px"/>
 
 <img src="/assets/img/Shorts/1_MonarchFrit/5.jpg" class="center" width="750px"/>
-*<span style="font-size: 0.75em;">Butterfly kickboxing.</span>*
+<span class="wm-caption">Butterfly kickboxing.</span>
 
 Diana was able to stand its ground. The Monarch finally gave up and took off.
 

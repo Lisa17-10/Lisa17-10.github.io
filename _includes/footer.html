@@ -2,6 +2,12 @@
   <div class="container-md beautiful-jekyll-footer">
     <div class="row">
       <div class="col-xl-8 offset-xl-2 col-lg-10 offset-lg-1">
+      {% unless page.url == "/aboutme/" %}
+      <div class="footer-about">
+        <a href="{{ '/aboutme/' | relative_url }}"><img src="{{ '/assets/img/DP/footer-about.jpg' | relative_url }}" alt="Pratyay and Sreemala" width="64" height="64" loading="lazy"></a>
+        <p>We are Pratyay and Sreemala, birders and photographers in Oklahoma, sharing a photographic diary of our adventures. <a href="{{ '/aboutme/' | relative_url }}">More about us&nbsp;&rarr;</a></p>
+      </div>
+      {% endunless %}
       {% include social-networks-links.html %}
       {% if page.footer-extra %}
         <div class="footer-custom-content">
