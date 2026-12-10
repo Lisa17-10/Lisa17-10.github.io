@@ -16,3 +16,13 @@
   .main-col { padding-left: 3rem; padding-right: 3rem;
               width: calc(83.333333% + 6rem - 30px); margin-left: calc(8.333333% - 3rem + 15px); margin-right: 0; }
 }
+
+/* Wide screens (1200 px and up): wider white panel, and full-width photos reach out into it.
+   The text keeps its original 920 px width. Delete this block to go back to text-width photos. */
+@media (min-width: 1200px) {
+  .main-col { --wm-pad: min(140px, calc(50vw - 500px)); --wm-bleed: calc(var(--wm-pad) - 50px);
+              padding-left: var(--wm-pad); padding-right: var(--wm-pad);
+              width: calc(920px + 2 * var(--wm-pad)); margin-left: calc(110px - var(--wm-pad)); }
+  .main-col .blog-post img[width="100%"] { max-width: none; width: calc(100% + 2 * var(--wm-bleed)); margin-left: calc(-1 * var(--wm-bleed));
+              max-height: 90vh; object-fit: contain; }
+}
