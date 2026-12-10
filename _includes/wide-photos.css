@@ -1,0 +1,21 @@
+{%- comment -%}
+  Wider photos on wide screens (1200 px and up). Switched on and off with
+  "wide-photos: true / false" in _config.yml. The text always keeps its 920 px width;
+  only photos that fill the text width (width="100%") get wider, up to 1100 px.
+  Photos are kept within 90% of the window height (square ones shrink and stay centered).
+{%- endcomment -%}
+{%- assign wm_bg = site.background | default: "white" -%}
+@media (min-width: 1200px) {
+{%- if wm_bg == "white" %}
+  /* White background: no panel, photos simply reach 90 px past the text on each side. */
+  .blog-post img[width="100%"] { max-width: none; width: calc(100% + 180px); margin-left: -90px;
+              max-height: 90vh; object-fit: contain; }
+{%- else %}
+  /* Textured backgrounds: the white panel grows to up to 1200 px, and photos reach into it. */
+  .main-col { --wm-pad: min(140px, calc(50vw - 500px)); --wm-bleed: calc(var(--wm-pad) - 50px);
+              padding-left: var(--wm-pad); padding-right: var(--wm-pad);
+              width: calc(920px + 2 * var(--wm-pad)); margin-left: calc(110px - var(--wm-pad)); }
+  .main-col .blog-post img[width="100%"] { max-width: none; width: calc(100% + 2 * var(--wm-bleed)); margin-left: calc(-1 * var(--wm-bleed));
+              max-height: 90vh; object-fit: contain; }
+{%- endif %}
+}

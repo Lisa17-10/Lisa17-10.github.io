@@ -154,4 +154,7 @@
   <link rel="stylesheet" href="{{ '/assets/css/wingmates.css' | relative_url }}">
   {%- assign wm_bg = site.background | default: "white" %}
   <style>{% include backgrounds/{{ wm_bg }}.css %}</style>
+  {%- if site.wide-photos %}
+  <style>{% include wide-photos.css %}</style>
+  {%- endif %}
 </head>
