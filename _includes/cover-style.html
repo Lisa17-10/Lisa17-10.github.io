@@ -1,7 +1,7 @@
 {%- comment -%}
   How a post's cover photo fits different screens (included from header.html).
   Every post: on tablets and computers the cover grows taller as the screen gets wider
-  (up to 58% of the screen height), so wide monitors crop less of the photo.
+  (up to 55% of the screen height), so wide monitors crop less of the photo.
   Optional lines in a post's header (front matter):
     cover-focus: 70% 30%   the spot to keep in view when the photo is cropped:
                            across then down, in percent (0% 0% = top left, 50% 50% = centre),
@@ -12,7 +12,7 @@
 {%- if page.cover-img and include.type == "post" -%}
 <style>
 @media (min-width: 768px) {
-  .intro-header.big-img { min-height: min(calc(100vw / 2.6), 58vh); display: flex; align-items: center; }
+  .intro-header.big-img { min-height: min(calc(100vw / 3), 55vh); display: flex; align-items: center; }
   .intro-header.big-img > .container-md { width: 100%; }
 }
 {%- if page.cover-focus %}
