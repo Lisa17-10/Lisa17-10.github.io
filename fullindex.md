@@ -8,31 +8,29 @@ share-description: "Every Wingmates blog post in one place, newest first, from t
 
 # Links to useful pages:
 
-**[About Us](https://www.wing-mates.com/aboutme/)**
+{% comment %} The pages and photos in this grid are listed in _data/useful_links.yml. {% endcomment %}
+{%- assign wm_potm = site.data.photos | where_exp: "p", "p.month" | sort: "month" | last -%}
+<div class="wm-links">
+{%- for l in site.data.useful_links -%}
+{%- if l.image == "latest-potm" -%}{%- assign img = wm_potm.image -%}{%- else -%}{%- assign img = l.image -%}{%- endif %}
+<a href="{{ l.url | relative_url }}"><img src="{% include thumb-path.html image=img %}" alt="" loading="lazy" width="96" height="96"{% if l.position %} style="object-position: {{ l.position }}"{% endif %}><span>{{ l.title }}</span></a>
+{%- endfor %}
+</div>
 
-**[What are the Wingmates up to?](https://www.wing-mates.com/updates/)**
-
-**[Want to be Friends of Wingmates?](https://www.wing-mates.com/friends/)**
-
-**[Featured Photos](https://www.wing-mates.com/featured/)**
-
-**[Photos of the Month](https://www.wing-mates.com/potm/)**
-
-**[Interested in photo prints?](https://www.wing-mates.com/prints/)**
-
-<br>
 <br>
 
 
 # Full index of our blog posts (in reverse chronological order):
 
-{% comment %} This list builds itself from the posts. No need to edit it. {% endcomment %}
+{% comment %} This list builds itself from the posts. No need to edit it.
+   The photo in front of each post is its thumbnail-img. {% endcomment %}
 {% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
 {% for year in years %}
 ## {{ year.name }}
 
 {% for post in year.items %}
-<p><strong><a href="{{ post.url | relative_url }}">{% include post-title.html post=post %}</a></strong></p>
+{%- assign thumb = post.thumbnail-img | default: post.share-img | default: post.cover-img %}
+<p class="wm-fi-post"><a href="{{ post.url | relative_url }}"><img src="{% include thumb-path.html image=thumb %}" alt="" loading="lazy" width="56" height="56"><strong>{% include post-title.html post=post %}</strong></a></p>
 {% endfor %}
 <br>
 {% endfor %}

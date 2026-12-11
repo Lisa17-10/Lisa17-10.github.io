@@ -1,0 +1,41 @@
+# The "Links to useful pages" grid at the top of the Full Index (fullindex.md), in this order.
+#   title:    the text under the photo
+#   url:      the page's address
+#   image:    the photo shown in the circle. Use "latest-potm" for the newest photo of the month.
+#             A smaller copy at the same path under /assets/img/thumbs/ is used when it exists.
+#   position: optional, which part of the photo stays in the circle when it is cropped:
+#             "left", "right", "top", "bottom" or two percentages like "35% 50%". Default: the centre.
+# Photos marked "placeholder" were picked by Claude; change them to whatever you like.
+
+- title: About Us
+  url: /aboutme/
+  image: /assets/img/DP/owlshirt.jpg
+
+- title: What are the Wingmates up to?
+  url: /updates/
+  image: /assets/img/DP/birdlam23.jpg          # placeholder
+
+- title: Want to be Friends of Wingmates?
+  url: /friends/
+  image: /assets/img/pages/pronghornfriends.jpg
+
+- title: Best of Wingmates
+  url: /bestof/
+  image: /assets/img/Featured/01.jpg           # placeholder
+
+- title: Gallery
+  url: /gallery/
+  image: /assets/img/POTM/2025/10.jpg          # placeholder
+  position: 35% 50%
+
+- title: Featured Photos
+  url: /featured/
+  image: /assets/img/Featured/20.jpg           # placeholder
+
+- title: Photos of the Month
+  url: /potm/
+  image: latest-potm
+
+- title: Interested in photo prints?
+  url: /prints/
+  image: /assets/img/pages/photobooks.jpg

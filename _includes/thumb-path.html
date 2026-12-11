@@ -1,0 +1,7 @@
+{%- comment -%}
+  The small copy of a photo: the same path under /assets/img/thumbs/ if that file exists,
+  otherwise the photo itself. Usage: {% include thumb-path.html image=path %}
+{%- endcomment -%}
+{%- assign wm_tp = include.image | replace_first: "/assets/img/", "/assets/img/thumbs/" -%}
+{%- assign wm_tp_hit = site.static_files | where: "path", wm_tp | first -%}
+{%- if wm_tp_hit -%}{{ wm_tp | relative_url }}{%- else -%}{{ include.image | relative_url }}{%- endif -%}
