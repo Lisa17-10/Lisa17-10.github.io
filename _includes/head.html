@@ -34,6 +34,12 @@
   {% endif %}
 
   <meta name="description" content="{{ description }}">
+  {%- if site.google-site-verification %}
+  <meta name="google-site-verification" content="{{ site.google-site-verification }}">
+  {%- endif %}
+  {%- if site.bing-site-verification %}
+  <meta name="msvalidate.01" content="{{ site.bing-site-verification }}">
+  {%- endif %}
 
   {% if site.mobile-theme-col %}
   <meta name="theme-color" content="{{ site.mobile-theme-col }}">

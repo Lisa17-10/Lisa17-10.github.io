@@ -119,6 +119,12 @@ background: paper
 wide-photos: true
 wide-text-width: 1000
 
+# Search engine ownership checks (Google Search Console, Bing Webmaster Tools).
+# Paste only the code inside content="..." from the tag they give you, then commit and push.
+# Leave empty if you verify through your domain's DNS settings instead.
+google-site-verification: ""
+bing-site-verification: ""
+
 page-col: "#FFFFFF"
 link-col: "#005fb3"
 hover-col: "#4c1a1a"
