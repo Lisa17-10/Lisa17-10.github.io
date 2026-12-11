@@ -12,6 +12,8 @@
 #             uses it to show each photo uncropped. (The site-update skill fills it in.)
 #   story:    optional. Address of the post this photo comes from, like /2024/02/28/OK_diary_Jan24/
 #             The gallery then shows a "Read the story" link.
+#   alt:      optional. A short plain description of the photo for screen readers and Google
+#             Images, like "Cedar Waxwing perched on a bare pecan branch". If left out, the title is used.
 #   caption:  the text after the photographer's name. For several paragraphs,
 #             write "caption: |" and put each paragraph on its own indented
 #             line, with an empty line between paragraphs (see the oldest entries).
@@ -29,6 +31,13 @@
 # Each gallery photo also needs a small copy, 440 px tall with the photo's own shape (not cropped;
 # about 25 KB), at the same path under /assets/img/thumbs/, e.g. /assets/img/thumbs/POTM/2026/2.jpg
 # for /assets/img/POTM/2026/2.jpg. Without it the gallery uses the full photo (slower).
+#
+# Gallery-only photos (not a photo of the month, not Featured) go in the last section of this file,
+# with image, title, by, category, gallery: yes, ratio, and optional alt, caption and story.
+#
+# Where photo files go: photos of the month in /assets/img/POTM/<year>/<month>.jpg (e.g. 2026/3.jpg),
+# Featured photos in /assets/img/Featured/<next number>.jpg, gallery-only photos in
+# /assets/img/Gallery/<year>-<short-name>.jpg.
 
 - month: "2026-02"
   image: /assets/img/POTM/2026/2.jpg
@@ -638,3 +647,6 @@
   featured_order: 20
   featured_size: wide
   featured_caption: "'Trying to fit in'. Photographed by Pratyay. Oklahoma, 2021."
+
+
+# ---- Gallery-only photos (no "month", no "featured"). They show in the gallery only. ----

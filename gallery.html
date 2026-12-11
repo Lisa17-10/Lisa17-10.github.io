@@ -36,16 +36,19 @@ share-description: "A gallery of our favorite photos: birds, butterflies, wildli
   {%- if p.month -%}
     {%- capture gcap -%}'{{ p.title }}' photographed by {{ p.by }}: {{ p.caption }}{%- endcapture -%}
     {%- assign gnote = p.month | append: "-01" | date: "%B %Y" | prepend: "Photo of the month, " -%}
-  {%- else -%}
+  {%- elsif p.featured -%}
     {%- assign gcap = p.featured_caption | default: p.caption -%}
     {%- assign gnote = "Featured photo" -%}
+  {%- else -%}
+    {%- capture gcap -%}'{{ p.title }}' photographed by {{ p.by }}{% if p.caption %}: {{ p.caption }}{% endif %}{%- endcapture -%}
+    {%- assign gnote = "" -%}
   {%- endif %}
   {%- assign r = p.ratio | default: 1.5 %}
   <li data-cat="{{ p.category | default: 'other' }}" style="--r:{{ r }}">
     <a href="{{ p.image | relative_url }}"{% if p.story %} data-story="{{ p.story | relative_url }}"{% endif %}>
-      <img src="{{ thumb | relative_url }}" alt="{{ p.title | escape }}" loading="lazy" width="{{ r | times: 440 | round }}" height="440">
+      <img src="{{ thumb | relative_url }}" alt="{{ p.alt | default: p.title | escape }}" loading="lazy" width="{{ r | times: 440 | round }}" height="440">
     </a>
-    <div class="wm-gal-cap" hidden>{{ gcap | markdownify }}<p class="wm-gal-note">{{ gnote }}</p></div>
+    <div class="wm-gal-cap" hidden>{{ gcap | markdownify }}{% if gnote != "" %}<p class="wm-gal-note">{{ gnote }}</p>{% endif %}</div>
   </li>
 {%- endfor %}
 </ul>

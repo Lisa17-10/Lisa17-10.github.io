@@ -3,9 +3,9 @@
 {%- if p.featured_caption -%}{%- assign fcap = p.featured_caption -%}
 {%- else -%}{%- capture fcap -%}'{{ p.title }}'. Photographed by {{ p.by }}. {{ p.caption }}{%- endcapture -%}{%- endif -%}
 {%- if p.featured_size == "medium" %}
-<img src="{{ p.image | relative_url }}" width="750px" class="center" alt="{{ p.title | escape }}"/>
+<img src="{{ p.image | relative_url }}" width="750px" class="center" alt="{{ p.alt | default: p.title | escape }}"/>
 {%- else %}
-<img src="{{ p.image | relative_url }}" width="100%" alt="{{ p.title | escape }}"/>
+<img src="{{ p.image | relative_url }}" width="100%" alt="{{ p.alt | default: p.title | escape }}"/>
 {%- endif %}
 <span class="wm-caption">{{ fcap }}</span>
 <br>

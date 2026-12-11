@@ -9,13 +9,13 @@
 <center> <span style="font-size: 2.5em">Photo of the month: {{ when }}</span> </center>
 <br>
 <figure class="potm potm-home">
-  <img src="{{ p.image | relative_url }}" alt="{{ p.title | escape }}" class="potm-img">
+  <img src="{{ p.image | relative_url }}" alt="{{ p.alt | default: p.title | escape }}" class="potm-img">
   <figcaption class="photo-caption">{{ cap | markdownify }}</figcaption>
 </figure>
 {%- else -%}
 <figure class="potm potm-page" id="potm-{{ p.month }}">
   <p class="potm-month"><strong>Photo of {{ when }}</strong></p>
-  <img src="{{ p.image | relative_url }}" alt="{{ p.title | escape }}" class="potm-img" loading="lazy">
+  <img src="{{ p.image | relative_url }}" alt="{{ p.alt | default: p.title | escape }}" class="potm-img" loading="lazy">
   <figcaption class="photo-caption">{{ cap | markdownify }}</figcaption>
 </figure>
 {%- endif -%}
