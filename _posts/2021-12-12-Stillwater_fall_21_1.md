@@ -1,5 +1,6 @@
 ---
 title: Fall stories from Stillwater
+series: Fall stories from Stillwater
 best-of: true
 tags: [Oklahoma, Butterflies, Migration, Fall]
 share-img: /assets/img/Blogs/1_Fall2021_part1/collage.png

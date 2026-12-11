@@ -3,19 +3,24 @@
   A post belongs to a series when its header (front matter) has a line like:
       series: Oklahoma Diaries
   Posts without that line show no row. Any new series works the same way.
-  The label under each picture is the part of the subtitle before " - "
-  (e.g. "April 2022" from "April 2022 - A birdy spring").
+  The label under each picture: when the post's title is the series name (the Oklahoma
+  Diaries, the Fall stories), the part of the subtitle before " - " (e.g. "April 2022" from
+  "April 2022 - A birdy spring", or "Part 2"); otherwise the post's title (e.g. "Birdlam 2024").
 {%- endcomment -%}
 {%- if page.series -%}
   {%- assign series_posts = site.posts | where: "series", page.series | reverse -%}
   {%- if series_posts.size > 1 -%}
-<section class="wm-series" aria-label="More from the {{ page.series }}">
-  <h5 class="wm-endhead">More from the {{ page.series }}</h5>
+<section class="wm-series" aria-label="More from {{ page.series }}">
+  <h5 class="wm-endhead">More from {{ page.series }}</h5>
   <div class="wm-series-row">
     {%- for post in series_posts -%}
       {%- if post.url == page.url -%}{%- continue -%}{%- endif -%}
       {%- assign thumb = post.thumbnail-img | default: post.share-img | default: post.cover-img -%}
-      {%- assign label = post.subtitle | default: post.title | split: " - " | first | strip -%}
+      {%- if post.title == page.series -%}
+        {%- assign label = post.subtitle | default: post.title | split: " - " | first | strip -%}
+      {%- else -%}
+        {%- assign label = post.title -%}
+      {%- endif -%}
       <a href="{{ post.url | relative_url }}" title="{% include post-title.html post=post %}">
         <img src="{{ thumb | relative_url }}" alt="" loading="lazy" width="96" height="96">
         <span>{{ label }}</span>

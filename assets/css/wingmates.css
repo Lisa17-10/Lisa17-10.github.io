@@ -138,7 +138,7 @@
 .wm-links { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.6rem 1rem; margin: 1.4rem 0 1rem; }
 .wm-links a { display: flex; flex-direction: column; align-items: center; text-align: center; text-decoration: none;
   font-weight: 700; font-size: 0.98rem; line-height: 1.3; }
-.wm-links img { width: 96px; height: 96px; object-fit: cover; border-radius: 50%; margin-bottom: 0.6rem;
+.wm-links img { width: 96px; height: 96px; object-fit: cover; border-radius: 6px; margin-bottom: 0.6rem;
   box-shadow: 0 1px 4px rgba(0,0,0,.15); transition: transform 0.15s; }
 .wm-links a:hover img { transform: scale(1.06); }
 .wm-fi-post { margin: 0 0 0.8rem; }

@@ -1,0 +1,30 @@
+{%- comment -%}
+  How a post's cover photo fits different screens (included from header.html).
+  Every post: on tablets and computers the cover grows taller as the screen gets wider
+  (up to 58% of the screen height), so wide monitors crop less of the photo.
+  Optional lines in a post's header (front matter):
+    cover-focus: 70% 30%   the spot to keep in view when the photo is cropped:
+                           across then down, in percent (0% 0% = top left, 50% 50% = centre),
+                           or words like "right top". Without it the centre is kept.
+    cover-fit: whole       show the whole photo, never cropped, with a blurred copy of it
+                           filling any space around it. For photos that no crop suits.
+{%- endcomment -%}
+{%- if page.cover-img and include.type == "post" -%}
+<style>
+@media (min-width: 768px) {
+  .intro-header.big-img { min-height: min(calc(100vw / 2.6), 58vh); display: flex; align-items: center; }
+  .intro-header.big-img > .container-md { width: 100%; }
+}
+{%- if page.cover-focus %}
+.intro-header.big-img, .intro-header.big-img .big-img-transition { background-position: {{ page.cover-focus }}; }
+{%- endif %}
+{%- if page.cover-fit == "whole" %}
+.intro-header.big-img { overflow: hidden; isolation: isolate; background-size: 0 0 !important; }
+.intro-header.big-img .big-img-transition { display: none; }
+.intro-header.big-img::before, .intro-header.big-img::after { content: ""; position: absolute;
+  background-image: inherit; background-repeat: no-repeat; background-position: center; }
+.intro-header.big-img::before { inset: -40px; background-size: cover; filter: blur(24px) brightness(0.7); z-index: -2; }
+.intro-header.big-img::after { inset: 0; background-size: contain; z-index: -1; }
+{%- endif %}
+</style>
+{%- endif -%}
