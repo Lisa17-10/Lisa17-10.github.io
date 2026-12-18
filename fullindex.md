@@ -20,7 +20,7 @@ share-description: "Every Wingmates blog post in one place, newest first, from t
 <br>
 
 
-# Full index of our blog posts (in reverse chronological order):
+# Full index of our blog posts:
 
 {% comment %} This list builds itself from the posts. No need to edit it.
    The photo in front of each post is its thumbnail-img. {% endcomment %}
