@@ -8,6 +8,7 @@ permalink: /2025/06/30/MonarchFrit/
 subtitle: A face-off
 excerpt: This is one of my most favorite series from this summer. This was also my first encounter with a Diana Fritillary. 
 cover-img: /assets/img/DP/gencover1.jpg
+series: Shorts
 category: Birding
 gh-repo: Lisa17-10/Lisa17-10.github.io
 ---
