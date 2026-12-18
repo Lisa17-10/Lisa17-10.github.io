@@ -13,24 +13,24 @@
 
 - title: What are the Wingmates up to?
   url: /updates/
-  image: /assets/img/DP/birdlam23.jpg          # placeholder
+  image: /assets/img/DP/birdlam23.jpg          
 
 - title: Want to be Friends of Wingmates?
   url: /friends/
-  image: /assets/img/pages/pronghornfriends.jpg
+  image: /assets/img/pages/sealhi.jpg
 
 - title: Best of Wingmates
   url: /bestof/
-  image: /assets/img/Featured/01.jpg           # placeholder
+  image: /assets/img/POTM/2022/07.jpg           
 
 - title: Gallery
   url: /gallery/
   image: /assets/img/POTM/2025/10.jpg          # placeholder
-  position: 35% 50%
+  position: 40% 50%
 
 - title: Featured Photos
   url: /featured/
-  image: /assets/img/Featured/20.jpg           # placeholder
+  image: /assets/img/POTM/2022/09.jpg           
 
 - title: Photos of the Month
   url: /potm/
