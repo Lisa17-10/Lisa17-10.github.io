@@ -39,6 +39,96 @@
 # Featured photos in /assets/img/Featured/<next number>.jpg, gallery-only photos in
 # /assets/img/Gallery/<year>-<short-name>.jpg.
 
+- month: "2026-11"
+  image: /assets/img/POTM/2026/11.jpg
+  title: "Sunflower stopover"
+  by: Pratyay
+  category: butterflies
+  gallery: yes
+  ratio: 0.898
+  alt: "Two Monarch butterflies on a stem of yellow sunflowers against a dark background"
+  caption: "Two Monarchs fueling up on Maximilian sunflowers during the fall migration."
+
+- month: "2026-10"
+  image: /assets/img/POTM/2026/10.jpg
+  title: "The Monarch and the moon"
+  by: Pratyay
+  category: butterflies
+  gallery: yes
+  ratio: 1.333
+  alt: "Monarch butterfly flying in a clear blue sky below a pale half moon"
+  caption: "A Monarch flying high under the half moon on an October morning, probably heading south for the winter."
+
+- month: "2026-09"
+  image: /assets/img/POTM/2026/9.jpg
+  title: "Monarch in the spotlight"
+  by: Pratyay
+  category: butterflies
+  gallery: yes
+  ratio: 1.534
+  alt: "Monarch butterfly flying above white-and-green flowering plants against a dark background"
+  caption: "A Monarch flying over snow-on-the-mountain, lit up by the late summer evening sun."
+
+- month: "2026-08"
+  image: /assets/img/POTM/2026/8.jpg
+  title: "Feed me!"
+  by: Pratyay
+  category: birds
+  gallery: yes
+  ratio: 0.952
+  alt: "Scissor-tailed Flycatcher flying toward two fledglings begging with open mouths on a wire"
+  caption: "A Scissor-tailed Flycatcher flying in to two very hungry fledglings waiting on a wire."
+
+- month: "2026-07"
+  image: /assets/img/POTM/2026/7.jpg
+  title: "Fireflies and the crescent"
+  by: Pratyay
+  category: landscapes
+  gallery: yes
+  ratio: 1.6
+  alt: "Crescent moon in a deep blue night sky framed by dark trees, with firefly light trails"
+  caption: "A summer night under the trees: a thin crescent moon, with fireflies drawing little yellow trails."
+
+- month: "2026-06"
+  image: /assets/img/POTM/2026/6.jpg
+  title: "Scissortail over the lake"
+  by: Pratyay
+  category: birds
+  gallery: yes
+  ratio: 1.499
+  alt: "Scissor-tailed Flycatcher in flight over blue water with its long forked tail spread"
+  caption: "A Scissor-tailed Flycatcher, Oklahoma’s state bird, flying low over the lake."
+
+- month: "2026-05"
+  image: /assets/img/POTM/2026/5.jpg
+  title: "Snack time"
+  by: Pratyay
+  category: birds
+  gallery: yes
+  ratio: 0.831
+  alt: "Red-headed Woodpecker clinging to a weathered wooden post with a seed in its bill"
+  caption: "A Red-headed Woodpecker with a seed in its bill, on a weathered wooden post."
+
+- month: "2026-04"
+  image: /assets/img/POTM/2026/4.jpg
+  title: "Spring song"
+  by: Pratyay
+  category: birds
+  gallery: yes
+  ratio: 0.901
+  alt: "Yellow Warbler singing on bare branches against a white sky"
+  caption: "A Yellow Warbler singing from the bare branches on a cloudy April evening."
+
+- month: "2026-03"
+  image: /assets/img/POTM/2026/3.jpg
+  title: "The first sliver"
+  by: Pratyay
+  category: landscapes
+  gallery: yes
+  ratio: 0.725
+  alt: "Silhouette of a bare tree against a purple-to-gold dusk sky with a thin crescent moon"
+  caption: "A day-old crescent moon above a bare tree as the evening sky turned from gold to purple."
+
 - month: "2026-02"
   image: /assets/img/POTM/2026/2.jpg
   title: "Heartbroken..."
