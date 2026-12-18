@@ -17,13 +17,13 @@ navbar-links:
   About Us: "aboutme"
   Friends of Wingmates: "friends"
   Index: 
-    - Tag Index: "/tags"
     - Full Index: "fullindex"
+    - Tag Index: "/tags"
   Favorites:
-    - Best of Wingmates: "bestof"
-    - Gallery: "gallery"
     - Photo of the month: "potm"
     - Featured: "featured"
+    - Gallery: "gallery"
+    - Best of Wingmates: "bestof"
   Prints: "prints"
 
 # --- Logo --- #
