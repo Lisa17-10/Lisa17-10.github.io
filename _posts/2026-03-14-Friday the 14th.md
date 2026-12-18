@@ -1,5 +1,6 @@
 ---
 title: Friday the 14th
+best-of: true
 tags: [Oklahoma]
 share-img: /assets/img/Blogs/14_Friday_the_14/sharethumb.jpg
 thumbnail-img: /assets/img/Blogs/14_Friday_the_14/thumb.jpg
