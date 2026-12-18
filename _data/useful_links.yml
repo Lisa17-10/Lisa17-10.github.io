@@ -18,7 +18,7 @@
 - title: Want to be Friends of Wingmates?
   url: /friends/
   image: /assets/img/pages/sealhi.jpg
-  position: 75% 50%
+  position: 85% 50%
 
 - title: Best of Wingmates
   url: /bestof/
@@ -27,7 +27,7 @@
 - title: Gallery
   url: /gallery/
   image: /assets/img/POTM/2025/10.jpg          # placeholder
-  position: 20% 50%
+  position: 15% 50%
 
 - title: Featured Photos
   url: /featured/
